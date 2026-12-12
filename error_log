@@ -1,0 +1,11 @@
+[18-Dec-2017 18:22:33 UTC] PHP Parse error:  syntax error, unexpected 'endforeach' (T_ENDFOREACH) in /home/eizouweb/public_html/demo/bijak/local/storage/framework/views/bed5ad2c4faafa3c43c7ebd57e65920db07f2d3c.php on line 293
+[15-Jan-2018 07:08:40 UTC] PHP Parse error:  syntax error, unexpected ')' in /home/eizouweb/public_html/demo/bijak/local/app/Http/Controllers/FrontController.php on line 265
+[15-Jan-2018 07:09:30 UTC] PHP Fatal error:  Class 'App\Http\Controllers\User' not found in /home/eizouweb/public_html/demo/bijak/local/app/Http/Controllers/FrontController.php on line 265
+[15-Jan-2018 07:10:20 UTC] PHP Fatal error:  Call to a member function first() on string in /home/eizouweb/public_html/demo/bijak/local/app/Http/Controllers/FrontController.php on line 265
+[02-Dec-2019 04:29:44 UTC] PHP Fatal error:  Call to a member function delete() on null in /home/jtoonnet/public_html/local/app/Http/Controllers/AboutController.php on line 201
+[01-Sep-2021 03:20:27 UTC] PHP Fatal error:  Call to a member function delete() on null in /home/jtoonnet/public_html/local/app/Http/Controllers/PortfolioController.php on line 304
+[02-Sep-2021 14:02:43 UTC] PHP Parse error:  syntax error, unexpected ';' in /home/jtoonnet/public_html/local/storage/framework/views/a8fd5d26a94d48c751a7b0bf7fe09dc2093119a4.php on line 71
+[02-Sep-2021 14:03:23 UTC] PHP Parse error:  syntax error, unexpected ';' in /home/jtoonnet/public_html/local/storage/framework/views/a8fd5d26a94d48c751a7b0bf7fe09dc2093119a4.php on line 71
+[02-Sep-2021 14:04:54 UTC] PHP Parse error:  syntax error, unexpected ';' in /home/jtoonnet/public_html/local/storage/framework/views/a8fd5d26a94d48c751a7b0bf7fe09dc2093119a4.php on line 73
+[02-Sep-2021 14:06:06 UTC] PHP Parse error:  syntax error, unexpected ';' in /home/jtoonnet/public_html/local/storage/framework/views/a8fd5d26a94d48c751a7b0bf7fe09dc2093119a4.php on line 73
+[03-Sep-2021 08:42:33 UTC] PHP Parse error:  syntax error, unexpected '->' (T_OBJECT_OPERATOR), expecting identifier (T_STRING) or variable (T_VARIABLE) or '{' or '$' in /home/jtoonnet/public_html/local/storage/framework/views/accfc7401cab08c205da096f1a5332f18856b4f1.php on line 66
